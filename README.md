@@ -70,6 +70,17 @@ I enjoy building practical projects, learning new technologies, and exploring th
 
 ## Featured Projects
 
+
+### 📈 Trends in US Mortality Rate 
+
+**Jupyter Notebook • NCHS**
+
+A data visualization project exploring mortality trends using NCHS data for a poster presentation.
+
+[View Repository](https://github.com/SlytherSavior/Trends-in-US-Mortality-Rate)
+
+---
+
 ### 🎒 Lost & Found
 
 **React Native • Firebase • NativeWind**
