@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://shrijanpoudel.com.np">
+  <!-- <a href="https://shrijanpoudel.com.np">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=About.me&logoColor=white" alt="Portfolio">
-  </a>
+  </a> -->
   <a href="https://linkedin.com/in/slyther">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
@@ -234,9 +234,9 @@ I'm always interested in connecting with people working in **technology, data sc
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 
-  <a href="https://shrijanpoudel.com.np">
+  <!-- <a href="https://shrijanpoudel.com.np">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio">
-  </a>
+  </a> -->
 
   <a href="https://linkedin.com/in/slyther">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
