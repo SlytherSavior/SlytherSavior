@@ -71,6 +71,16 @@ I enjoy building practical projects, learning new technologies, and exploring th
 ## Featured Projects
 
 
+### 🔐 PQMessenger
+
+**React • Python Flask • Firebase • Redis • Kyber**
+
+A team project where I served as lead developer, overseeing implementation of a post-quantum secure real-time messaging application with authentication, friend management, and encrypted communication.
+
+[View Repository](https://github.com/uunchaicrypto/pqmessenger)
+
+---
+
 ### 📈 Trends in US Mortality Rate 
 
 **Jupyter Notebook • NCHS**
