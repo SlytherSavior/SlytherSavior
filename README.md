@@ -32,11 +32,11 @@ My journey in technology began with web development and gradually expanded into 
 
 I enjoy building practical projects, learning new technologies, and exploring the intersection of **mathematics, computation, and real-world problem solving**.
 
-- 🎓 Studying **Data Science & Mathematics** at Howard University
-- 🔬 Interested in **AI, Data Science, Mathematics, and Research**
-- 💻 Experience with **web, mobile, backend, and software development**
-- 🧠 Always learning, experimenting, and building
-- 🌐 Portfolio: [shrijanpoudel.com.np](https://shrijanpoudel.com.np)
+-  Studying **Data Science & Mathematics** at Howard University
+-  Interested in **AI, Data Science, Mathematics, and Research**
+-  Experience with **web, mobile, backend, and software development**
+-  Always learning, experimenting, and building
+<!-- - 🌐 Portfolio: [shrijanpoudel.com.np](https://shrijanpoudel.com.np) -->
 
 ---
 
@@ -70,20 +70,9 @@ I enjoy building practical projects, learning new technologies, and exploring th
 
 ## Featured Projects
 
-
-### 🔐 PQMessenger
-
-**React • Python Flask • Firebase • Redis • Kyber**
-
-A team project where I served as lead developer, overseeing implementation of a post-quantum secure real-time messaging application with authentication, friend management, and encrypted communication.
-
-[View Repository](https://github.com/uunchaicrypto/pqmessenger)
-
----
-
 ### 📈 Trends in US Mortality Rate 
 
-**Jupyter Notebook • NCHS**
+**Jupyter Notebook • Python Libraries**
 
 A data visualization project exploring mortality trends using NCHS data for a poster presentation.
 
@@ -98,6 +87,16 @@ A data visualization project exploring mortality trends using NCHS data for a po
 A mobile application designed for schools to simplify reporting and discovering lost or found items.
 
 [View Repository](https://github.com/SlytherSavior/lost-and-found)
+
+---
+
+### 🔐 PQMessenger
+
+**React • Python Flask • Firebase • Redis • Kyber**
+
+A team project where I served as lead developer, overseeing implementation of a post-quantum secure real-time messaging application with authentication, friend management, and encrypted communication.
+
+[View Repository](https://github.com/uunchaicrypto/pqmessenger)
 
 ---
 
